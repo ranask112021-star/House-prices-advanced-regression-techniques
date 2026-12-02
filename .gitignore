@@ -1,0 +1,19 @@
+# Local Python environments
+/venv/
+/.venv/
+
+# Kaggle competition data (download locally; do not commit)
+/train.csv
+/test.csv
+/sample_submission.csv
+/data_description.txt
+/data/
+
+# Local model and submission artifacts
+/models/
+*.pkl
+/notebooks/submission*.csv
+
+# Python and Jupyter-generated files
+__pycache__/
+.ipynb_checkpoints/
